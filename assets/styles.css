@@ -234,6 +234,7 @@ main { padding-bottom: 4px; }
 }
 .kicker { margin: 0 0 10px; font-size: 10.5px; font-weight: 700; letter-spacing: .2em; line-height: 1.5; color: var(--gold); }
 .section-head h2 { margin: 0; font-family: var(--serif); font-weight: 700; font-size: clamp(31px, 3.15vw, 43px); line-height: 1.15; letter-spacing: -.025em; color: var(--ink); }
+.keep-together { white-space: nowrap; }
 .section-desc { max-width: 720px; margin: 12px 0 0; color: var(--muted); font-size: 14.5px; line-height: 1.85; }
 
 .card {
